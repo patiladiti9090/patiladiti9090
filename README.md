@@ -1,4 +1,3 @@
-# Hi 👋, I'm Aditi Dipak Patil
 
 ### MCA Student | Aspiring Java Backend Developer
 
